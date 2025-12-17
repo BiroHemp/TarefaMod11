@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agência Criativa Web</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">Agência Criativa Web</div>
+
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="home">
+    <picture class="home-picture">
+      <source
+        srcset="
+          img/banner-480.jpg 480w,
+          img/banner-768.jpg 768w,
+          img/banner-1280.jpg 1280w
+        "
+        sizes="100vw"
+      >
+      <img
+        src="img/banner-1280.jpg"
+        alt="Agência Criativa Web - Design Digital"
+        class="home-img"
+      >
+    </picture>
+
+    <div class="home-content">
+      <h1>Transformamos ideias em experiências digitais</h1>
+      <p>Soluções criativas em design e desenvolvimento web.</p>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="sobre">
+    <h2>Sobre Nós</h2>
+    <p>
+      Somos uma agência de design digital especializada em criar soluções
+      modernas, funcionais e impactantes. Trabalhamos com criatividade,
+      inovação e foco em resultados.
+    </p>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="servicos">
+    <h2>Nossos Serviços</h2>
+
+    <div class="servicos-grid">
+
+      <div class="servico-card">
+        <img
+          src="img/design-400.jpg"
+          srcset="
+            img/design-200.jpg 200w,
+            img/design-400.jpg 400w,
+            img/design-800.jpg 800w
+          "
+          sizes="(max-width: 600px) 90vw, 250px"
+          alt="Design Gráfico"
+          loading="lazy"
+        >
+        <h3>Design Gráfico</h3>
+        <p>Criação visual moderna e alinhada à identidade da marca.</p>
+      </div>
+
+      <div class="servico-card">
+        <img
+          src="img/web-400.jpg"
+          srcset="
+            img/web-200.jpg 200w,
+            img/web-400.jpg 400w,
+            img/web-800.jpg 800w
+          "
+          sizes="(max-width: 600px) 90vw, 250px"
+          alt="Desenvolvimento Web"
+          loading="lazy"
+        >
+        <h3>Desenvolvimento Web</h3>
+        <p>Sites rápidos, responsivos e focados em performance.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="depoimentos">
+    <h2>Depoimentos</h2>
+
+    <div class="depoimento">
+      <p>"Excelente trabalho, superou nossas expectativas!"</p>
+      <span>— João Silva</span>
+    </div>
+
+    <div class="depoimento">
+      <p>"Equipe profissional e extremamente criativa."</p>
+      <span>— Maria Oliveira</span>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="contato">
+    <h2>Contato</h2>
+
+    <div class="contato-info">
+      <p><strong>Endereço:</strong> Av. Criativa, 123</p>
+      <p><strong>Telefone:</strong> (11) 99999-9999</p>
+      <p><strong>E-mail:</strong> contato@agenciacriativaweb.com</p>
+    </div>
+
+    <form class="contato-form">
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <textarea placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2025 Agência Criativa Web — Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
